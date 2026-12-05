@@ -1,4 +1,4 @@
-/*! hub-nav.js v2.0.0 (2026-12-05) ~ INNERG INTEL shared navigation.
+/*! hub-nav.js v2.0.1 (2026-12-05) ~ INNERG INTEL shared navigation.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -207,7 +207,12 @@
     renderSide(nav);
     var stay = el('p', 'side-label', 'Stay close');
     var ul = el('ul'); var li = el('li'); var a = el('a', '', 'Sign up for emails');
-    a.href = '#ig-signup';
+    if (d.footer === 'off') {
+      a.href = PULSE_FORM;
+      a.appendChild(svg(EXT));
+    } else {
+      a.href = '#ig-signup';
+    }
     li.appendChild(a); ul.appendChild(li);
     nav.appendChild(stay); nav.appendChild(ul);
     inner.appendChild(nav);
