@@ -55,7 +55,7 @@ Copies are vendored (not loaded from innergintel.study) so the nav still works o
 
 **Two modes**
 
-- **Shell** (default, used by Pulse, InnerGReads, Market Pulse, SI Workshops, the Program, But SI Can, Team, Learn, Ecosystem and Home Base): the script adds the sticky sidebar at 960px and up, an Explore button with a drawer below 960px, the standard Stay informed footer (same card as innergintel.study: choose INNERG Pulse and/or the INNERG Newsletter), and the scroll-to-top arrow. There is no "Back to the hub" link. A page's own footer is hidden when this footer is injected.
+- **Shell** (default, used by Pulse, InnerGReads, Market Pulse, SI Workshops, the Program, But SI Can, Team, Learn, Ecosystem): the script adds the sticky sidebar at 960px and up, an Explore button with a drawer below 960px, the standard Stay informed footer (same card as innergintel.study: choose INNERG Pulse and/or the INNERG Newsletter), and the scroll-to-top arrow. There is no "Back to the hub" link. A page's own footer is hidden when this footer is injected.
 - **Mount** (used here and on research.innergintel.study, which have their own sidebar shell): the script only fills `[data-innerg-nav="side"]` and `[data-innerg-nav="footer"]`. Page-only links go in `[data-innerg-local="before"]` or `[data-innerg-local="after"]` blocks inside the side container and are kept.
 
 Optional attributes on the script tag: `data-no-top` (page has its own top button), `data-footer="off"` (no injected footer, for example an unsubscribe page), `data-layout="drawer"` (no persistent sidebar, for full-screen apps).
