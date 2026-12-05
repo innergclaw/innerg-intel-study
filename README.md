@@ -36,3 +36,7 @@ Browser checks use isolated, mocked provider responses and never enroll a real
 email. To run them, install the test browser with `npx playwright install chromium`
 and run `npm run test:browser`. The component design is adapted from
 [Kedhareswer Naidu’s Wordmark Newsletter Signup](https://preview.21st.dev/@kedhareswer/components/wordmark-newsletter-signup).
+
+## Layout
+
+The homepage uses a sticky sidebar (desktop, 960px and up) that becomes a drawer behind a Menu button on smaller screens. Sidebar behavior lives in `assets/nav.js`; layout and Style A colors live in `assets/style.css`. The footer holds the existing INNERG Pulse + Newsletter sign-up (`newsletter.tsx`, rebuilt with `npm run build` into `assets/generated/`). The display face is a Latin subset of Fraunces (SIL OFL) in `assets/fonts/`.

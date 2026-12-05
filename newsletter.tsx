@@ -7,7 +7,7 @@ import "./assets/newsletter.css"
 const pulse="INNERG Pulse"
 const newsletter="INNERG Newsletter"
 const topics=[pulse,newsletter]
-const palette={ground:"#eaddcc",mark:"#8e3028",paper:"#fff9ee",ink:"#211915",accent:"#8e3028",onAccent:"#ffffff",headline:"#8e3028"}
+const palette={ground:"#1E1414",mark:"#9E2B25",paper:"#F3EBDD",ink:"#1E1414",accent:"#9E2B25",onAccent:"#ffffff",headline:"#9E2B25"}
 
 function InnergSignup(){
   const [selected,setSelected]=React.useState<string[]>([])
@@ -79,7 +79,7 @@ function InnergSignup(){
         {wantsNewsletter&&<div className="substack-box">
           <h3>INNERG Newsletter</h3><p>Subscribe separately on Substack. {wantsPulse?"This step is separate from Pulse confirmation.":""}</p>
           <iframe src={SUBSTACK_EMBED} title="Subscribe to the INNERG Newsletter on Substack" width="480" height="320" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"/>
-          <a href={SUBSTACK_SIGNUP}>Open Substack signup ↗</a>
+          <a className="substack-open" href={SUBSTACK_SIGNUP}>Open Substack signup<svg className="ext" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 8 8 2M3.5 2H8v4.5" fill="none" stroke="currentColor" strokeWidth="1.4"/></svg></a>
         </div>}
       </>}
     />
