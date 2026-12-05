@@ -26,6 +26,7 @@ innerg-watchlist .
 innerg-team .
 innerg-ecosystem .
 innerg-learn .
+nasirr-mayo-brand .
 "
 
 WORK="$(mktemp -d)"
