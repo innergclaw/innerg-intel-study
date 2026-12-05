@@ -40,3 +40,47 @@ and run `npm run test:browser`. The component design is adapted from
 ## Layout
 
 The homepage uses a sticky sidebar (desktop, 960px and up) that becomes a drawer behind a Menu button on smaller screens. Sidebar behavior lives in `assets/nav.js`; layout and Style A colors live in `assets/style.css`. The footer holds the existing INNERG Pulse + Newsletter sign-up (`newsletter.tsx`, rebuilt with `npm run build` into `assets/generated/`). The display face is a Latin subset of Fraunces (SIL OFL) in `assets/fonts/`.
+
+## Shared navigation (all INNERG INTEL sites)
+
+Every INNERG INTEL site shows the same sidebar links, with innergintel.study as home. The one source for those links is **`assets/hub-nav.js`** in this repo (the `LINKS` list near the top), styled by **`assets/hub-nav.css`**.
+
+Each site keeps an identical copy of both files next to its pages and loads it with one tag before `</body>`:
+
+```html
+<script src="hub-nav.js" defer></script>
+```
+
+Copies are vendored (not loaded from innergintel.study) so the nav still works on pages with a strict Content Security Policy and never depends on another site being up.
+
+**Two modes**
+
+- **Shell** (default, used by Pulse, InnerGReads, Market Pulse, SI Workshops, the Program, But SI Can, Team, Learn and Ecosystem): the script adds the sticky sidebar at 960px and up, an Explore button with a drawer below 960px, a footer with the INNERG Pulse and INNERG Newsletter sign-up, and the scroll-to-top arrow. There is no "Back to the hub" link.
+- **Mount** (used here and on research.innergintel.study, which have their own sidebar shell): the script only fills `[data-innerg-nav="side"]` and `[data-innerg-nav="footer"]`. Page-only links go in `[data-innerg-local="before"]` or `[data-innerg-local="after"]` blocks inside the side container and are kept.
+
+Optional attributes on the script tag: `data-no-top` (page has its own top button), `data-footer="off"` (no injected footer, for example an unsubscribe page), `data-layout="drawer"` (no persistent sidebar, for full-screen apps).
+
+**Canonical links**
+
+| Section | Link | URL |
+|---|---|---|
+| INNERG INTEL | Home | https://innergintel.study/ |
+| | About INNERG INTEL | https://innergintel.study/#about |
+| Learn | INNERG LEARN | https://innergclaw.github.io/innerg-learn/ |
+| | SI Workshops | https://innergclaw.github.io/innerg-ai-classes/ |
+| | InnerG Intelligence Program | https://innergclaw.github.io/innerg-ai-program-signup/ |
+| Research + news | INNERG RESEARCH | https://research.innergintel.study/ |
+| | INNERG PULSE | https://pulse.innergintel.study/ |
+| | Labor brief | https://pulse.innergintel.study/labor/ |
+| | INNERG Market Pulse | https://innergclaw.github.io/innerg-watchlist/ |
+| Read + watch | InnerGReads | https://www.innergreads.study/ |
+| | INNERG Newsletter | https://innergintelligence.substack.com/ |
+| | YouTube | https://www.youtube.com/@innergintel |
+| Community | INNERG ID membership | https://nasirr.innergintel.study/membership/ |
+| | INNERG ECOSYSTEM | https://innergclaw.github.io/innerg-ecosystem/ |
+
+**To change a link**
+
+1. Edit `LINKS` in `assets/hub-nav.js` (and bump the version in its first line and in `assets/hub-nav.css`).
+2. Merge that change here.
+3. Run `scripts/sync-hub-nav.sh --check` to see which sites are out of date, then `scripts/sync-hub-nav.sh` to open one PR per site that copies the two files. Nothing is merged automatically.
