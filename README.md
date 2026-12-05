@@ -69,11 +69,11 @@ Optional attributes on the script tag: `data-no-top` (page has its own top butto
 | Research + news | INNERG RESEARCH | https://research.innergintel.study/ |
 | | INNERG PULSE | https://pulse.innergintel.study/ |
 | | INNERG JOBS | https://pulse.innergintel.study/labor/ |
-| Read + watch | InnerGReads | https://www.innergreads.study/ |
-| | INNERG Newsletter | https://innergintelligence.substack.com/ |
+| Read + watch | InnerGReads (footer only, not in the sidebar) | https://www.innergreads.study/ |
+| | INNERG NEWSLETTER | https://innergintelligence.substack.com/ |
 | | YouTube | https://www.youtube.com/@innergintel |
-| Community | INNERG ID membership | https://nasirr.innergintel.study/membership/ |
-| | INNERG ECOSYSTEM | https://innergclaw.github.io/innerg-ecosystem/ |
+| Community | INNERG ID MEMBERSHIP | https://nasirr.innergintel.study/membership/ |
+| | INNERG ECOSYSTEM (footer only, not in the sidebar) | https://innergclaw.github.io/innerg-ecosystem/ |
 
 **To change a link**
 

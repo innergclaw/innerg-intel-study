@@ -1,4 +1,4 @@
-/*! hub-nav.js v2.0.2 (2026-12-05) ~ INNERG INTEL shared navigation.
+/*! hub-nav.js v2.0.3 (2026-12-05) ~ INNERG INTEL shared navigation.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -35,6 +35,7 @@
   var NEWSLETTER_EMBED = 'https://innergintelligence.substack.com/embed';
 
   // The one canonical link set. Order = order in the sidebar.
+  // An optional third item { side: false } keeps a link in the footer only.
   var LINKS = [
     { label: 'INNERG INTEL', items: [
       ['Home', 'https://innergintel.study/'],
@@ -46,13 +47,13 @@
       ['INNERG JOBS', 'https://pulse.innergintel.study/labor/']
     ]},
     { label: 'Read + watch', items: [
-      ['InnerGReads', 'https://www.innergreads.study/'],
-      ['INNERG Newsletter', 'https://innergintelligence.substack.com/'],
+      ['InnerGReads', 'https://www.innergreads.study/', { side: false }],
+      ['INNERG NEWSLETTER', 'https://innergintelligence.substack.com/'],
       ['YouTube', 'https://www.youtube.com/@innergintel']
     ]},
     { label: 'Community', items: [
-      ['INNERG ID membership', 'https://nasirr.innergintel.study/membership/'],
-      ['INNERG ECOSYSTEM', 'https://innergclaw.github.io/innerg-ecosystem/']
+      ['INNERG ID MEMBERSHIP', 'https://nasirr.innergintel.study/membership/'],
+      ['INNERG ECOSYSTEM', 'https://innergclaw.github.io/innerg-ecosystem/', { side: false }]
     ]}
   ];
   window.INNERG_NAV_LINKS = LINKS;
@@ -136,9 +137,11 @@
     container.textContent = '';
     if (before) container.appendChild(before);
     LINKS.forEach(function (g, i) {
+      var items = g.items.filter(function (it) { return !(it[2] && it[2].side === false); });
+      if (!items.length) return;
       if (i > 0 || before) container.appendChild(el('p', 'side-label', g.label));
       var ul = el('ul');
-      g.items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
+      items.forEach(function (it) { var li = el('li'); li.appendChild(linkFor(it)); ul.appendChild(li); });
       container.appendChild(ul);
     });
     if (after) container.appendChild(after);
