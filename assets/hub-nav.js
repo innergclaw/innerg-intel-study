@@ -1,4 +1,4 @@
-/*! hub-nav.js v2.0.1 (2026-12-05) ~ INNERG INTEL shared navigation.
+/*! hub-nav.js v2.0.2 (2026-12-05) ~ INNERG INTEL shared navigation.
  * Canonical source: innergclaw/innerg-intel-study, assets/hub-nav.js + assets/hub-nav.css.
  * Every INNERG INTEL site keeps an identical copy of both files (sync with
  * scripts/sync-hub-nav.sh in innerg-intel-study). Edit links ONLY in LINKS below.
@@ -40,16 +40,10 @@
       ['Home', 'https://innergintel.study/'],
       ['About INNERG INTEL', 'https://innergintel.study/#about']
     ]},
-    { label: 'Learn', items: [
-      ['INNERG LEARN', 'https://innergclaw.github.io/innerg-learn/'],
-      ['SI Workshops', 'https://innergclaw.github.io/innerg-ai-classes/'],
-      ['InnerG Intelligence Program', 'https://innergclaw.github.io/innerg-ai-program-signup/']
-    ]},
     { label: 'Research + news', items: [
       ['INNERG RESEARCH', 'https://research.innergintel.study/'],
       ['INNERG PULSE', 'https://pulse.innergintel.study/'],
-      ['Labor brief', 'https://pulse.innergintel.study/labor/'],
-      ['INNERG Market Pulse', 'https://innergclaw.github.io/innerg-watchlist/']
+      ['INNERG JOBS', 'https://pulse.innergintel.study/labor/']
     ]},
     { label: 'Read + watch', items: [
       ['InnerGReads', 'https://www.innergreads.study/'],

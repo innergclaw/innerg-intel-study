@@ -66,13 +66,9 @@ Optional attributes on the script tag: `data-no-top` (page has its own top butto
 |---|---|---|
 | INNERG INTEL | Home | https://innergintel.study/ |
 | | About INNERG INTEL | https://innergintel.study/#about |
-| Learn | INNERG LEARN | https://innergclaw.github.io/innerg-learn/ |
-| | SI Workshops | https://innergclaw.github.io/innerg-ai-classes/ |
-| | InnerG Intelligence Program | https://innergclaw.github.io/innerg-ai-program-signup/ |
 | Research + news | INNERG RESEARCH | https://research.innergintel.study/ |
 | | INNERG PULSE | https://pulse.innergintel.study/ |
-| | Labor brief | https://pulse.innergintel.study/labor/ |
-| | INNERG Market Pulse | https://innergclaw.github.io/innerg-watchlist/ |
+| | INNERG JOBS | https://pulse.innergintel.study/labor/ |
 | Read + watch | InnerGReads | https://www.innergreads.study/ |
 | | INNERG Newsletter | https://innergintelligence.substack.com/ |
 | | YouTube | https://www.youtube.com/@innergintel |
