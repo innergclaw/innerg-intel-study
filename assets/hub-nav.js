@@ -54,10 +54,17 @@
       ['INNERG ID MEMBERSHIP', 'https://nasirr.innergintel.study/membership/']
     ]}
   ];
-  window.INNERG_NAV_LINKS = LINKS;
-
   var script = document.currentScript;
   var d = (script && script.dataset) || {};
+  if ('homeNav' in d) {
+    LINKS = LINKS.filter(function (group) { return group.label !== 'Community'; });
+    LINKS.forEach(function (group) {
+      group.items.forEach(function (item) {
+        if (item[1] === 'https://www.youtube.com/@innergintel') item[0] = 'YOUTUBE';
+      });
+    });
+  }
+  window.INNERG_NAV_LINKS = LINKS;
   var root = document.documentElement;
   var NS = 'http://www.w3.org/2000/svg';
 
