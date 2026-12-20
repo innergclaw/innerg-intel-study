@@ -139,11 +139,3 @@ main{padding-bottom:clamp(2.5rem,6vw,4rem)}
 }
 @media(max-width:380px){.hero{grid-template-columns:minmax(0,1fr) minmax(83px,.64fr);gap:.65rem}.kicker{font-size:.57rem}.section-heading .eyebrow{display:none}}
 
-/* First-visit seal reveal, following the INNERG PULSE entrance. */
-html.splash-on{overflow:hidden}
-.site-splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;cursor:pointer;background:var(--paper);transition:opacity .45s ease,visibility .45s ease}
-.site-splash::before{content:"";position:absolute;inset:0;opacity:.24;pointer-events:none;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.site-splash.is-out{opacity:0;visibility:hidden;pointer-events:none}
-.site-splash-seal{position:relative;display:block;width:min(200px,58vw);height:auto;aspect-ratio:1;clip-path:circle(49.2% at 50% 50%);mix-blend-mode:multiply;animation:seal-land 1s cubic-bezier(.2,.75,.2,1) both}
-@keyframes seal-land{0%{opacity:0;transform:scale(2.4) rotate(-14deg)}60%{opacity:1;transform:scale(.94) rotate(2deg)}100%{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){html.splash-on{overflow:auto}.site-splash{display:none}}
