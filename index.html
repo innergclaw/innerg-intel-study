@@ -2,7 +2,24 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F3EBDD">
 <title>INNERG INTEL | Official Homepage</title>
 <meta name="description" content="Explore INNERG INTEL: independent research, education, technology, community, and media. Learn the system. Recode the mind. Build the future.">
-<link rel="preload" href="assets/fonts/fraunces-soft-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="assets/innerg-emblem.webp"><link rel="preload" href="assets/innerg-emblem.webp" as="image"><link rel="stylesheet" href="assets/style.css?v=sidenav-1"><script>document.documentElement.classList.add("js")</script><script defer src="assets/splash.js?v=1"></script><script defer src="assets/hub-nav.js?v=jobs-footer-1" data-home-nav></script><script defer src="assets/nav.js?v=1"></script>
+<link rel="preload" href="assets/fonts/fraunces-soft-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="assets/innerg-emblem.webp"><link rel="preload" href="assets/innerg-emblem.webp" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=entry-gate-1"><link rel="stylesheet" href="assets/entry-gate.css?v=1">
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add("js");
+  try{
+    if(sessionStorage.getItem("innerg_entry_unlocked")==="1") root.classList.add("entry-open");
+    else root.classList.add("entry-locked");
+  }catch(e){ root.classList.add("entry-open"); }
+})();
+</script>
+<script defer src="assets/scene.js?v=1"></script>
+<script defer src="assets/entry-gate.js?v=1"></script>
+<script defer src="assets/hub-nav.js?v=jobs-footer-1" data-home-nav></script>
+<script defer src="assets/nav.js?v=1"></script>
 <link rel="stylesheet" href="assets/generated/newsletter.css?v=1"><script type="module" src="assets/generated/newsletter.js?v=1"></script>
 <style>
   /* Keep scrolling native. Only elements waiting below the fold are animated. */
@@ -49,6 +66,14 @@
   }, {once:true});
 </script>
 </head><body>
+<div class="entry-gate" id="entry-gate" role="dialog" aria-modal="true" aria-labelledby="entry-title">
+<p class="entry-gate-brand"><span class="entry-gate-dot" aria-hidden="true"></span>InnerG Intel</p>
+<h1 id="entry-title">Step into the study.</h1>
+<p class="entry-gate-sub">Slide the brass key into the lock.</p>
+<svg id="lock" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg" role="slider" tabindex="0" aria-label="Brass key. Slide right to unlock" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-describedby="entry-status"></svg>
+<p id="entry-status" aria-live="polite">Locked</p>
+<p class="entry-gate-foot">Learn the system. Recode the mind. Build the future.</p>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="shell">
 <header class="topbar">
@@ -70,7 +95,7 @@
 <li><a href="https://www.youtube.com/@innergintel">YOUTUBE</a></li>
 </ul>
 </nav>
-<div class="side-foot"><p>Learn the system.<br>Recode the mind.<br>Build the future.</p></div>
+<div class="side-foot"><p>Learn the system.<br>Recode the mind.<br>Build the future.</p><button class="entry-relock" type="button">Lock it again</button></div>
 </div>
 </div>
 <div class="content" id="content">
@@ -96,7 +121,7 @@
 <div><p class="foot-label">INNERG INTEL</p><ul><li><a href="https://research.innergintel.study/">INNERG RESEARCH</a></li><li><a href="https://pulse.innergintel.study/">INNERG PULSE</a></li><li><a href="https://innergintelligence.substack.com/">INNERG NEWSLETTER</a></li><li><a href="https://www.youtube.com/@innergintel">YOUTUBE</a></li></ul></div>
 </nav>
 </div>
-<div class="foot-base"><a class="brand" href="./"><img src="assets/innerg-emblem.webp" width="38" height="38" alt=""><span>INNERG INTEL</span></a><p>Philadelphia, PA <span aria-hidden="true">&middot;</span> Founded by <a href="https://nasirr.innergintel.study">Nasirr Mayo</a></p><p class="foot-motto">Learn the system. Recode the mind. Build the future.</p></div>
+<div class="foot-base"><a class="brand" href="./"><img src="assets/innerg-emblem.webp" width="38" height="38" alt=""><span>INNERG INTEL</span></a><p>Philadelphia, PA <span aria-hidden="true">&middot;</span> Founded by <a href="https://nasirr.innergintel.study">Nasirr Mayo</a></p><p class="foot-motto">Learn the system. Recode the mind. Build the future.</p><button class="entry-relock" type="button">Lock it again</button></div>
 </footer>
 </div>
 </div>

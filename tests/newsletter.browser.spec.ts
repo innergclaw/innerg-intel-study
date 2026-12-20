@@ -19,6 +19,7 @@ test.beforeEach(async ({page})=>{
       parent.postMessage({protocol:m.protocol,id:m.id,status},e.origin);
     });</script>`}))
   await page.route("https://innergintelligence.substack.com/embed",r=>r.fulfill({contentType:"text/html",body:"<title>Substack test fixture</title><label>Email for Substack <input type=email></label>"}))
+  await page.addInitScript(()=>{sessionStorage.setItem("innerg_entry_unlocked","1")})
   await page.goto(apex)
 })
 test("Pulse and newsletter can both be chosen; success waits on the Pulse code",async({page})=>{
